@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Arif Can
 
-🌐 [arifcan.vercel.app](https://arifcan.vercel.app/)
+🌐 [arifcan.vercel.app](https://arifcancv.vercel.app/)
 
 > *I see coding not just as a job, but as the art of building systems.*
 
